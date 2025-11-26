@@ -1,0 +1,7 @@
+boto3
+bedrock-agentcore
+strands-agents
+# This specific syntax installs the extra libraries needed for the interpreter
+strands-agents-tools[agent_core_code_interpreter,agent_core_browser]
+# uvicorn<0.30.0
+playwright       # <--- NEW: Required for the browser
